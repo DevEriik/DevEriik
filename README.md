@@ -57,7 +57,7 @@
 <h3 align="center">🎧 Lo que escucho</h3>
 
 <p align="center">
-  <img src="![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31khuenge7mc4p5gso63qbedfgpi&theme=dracula&count=3&header=0&time=0)" alt="Spotify recently played" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31khuenge7mc4p5gso63qbedfgpi&theme=dracula&count=3&header=0&time=0" alt="Spotify recently played" />
 </p>
 
 
