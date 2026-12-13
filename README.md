@@ -8,9 +8,29 @@
 
 <img data-importer="image" align="right" height="200" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExODZjZXR0YXQ1cGlocHJyZTJ6cmIyejNkMzRieTdzNGxiMWhqaXdrbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SvFocn0wNMx0iv2rYz/giphy.gif"  />
 
+## <h1 align="center">¡Hola! Soy Erik 👋</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=435&lines=Desarrollador+Full+Stack;Apasionado+por+React+y+TypeScript;Creando+aplicaciones+web+escalables;Freelancer" alt="Typing SVG" />
+  </a>
+</p>
+
+---
+
+```text
+💻 Soy Desarrollador Full Stack enfocado en crear aplicaciones web modernas
+🚀 Trabajando con el ecosistema de JavaScript, TypeScript, React y Express
+🗄️ Experiencia diseñando bases de datos relacionales con PostgreSQL y Docker
+🌱 Aprendiendo nuevas arquitecturas y mejorando buenas prácticas cada día
+💬 Preguntame sobre desarrollo web o cualquier idea de proyecto
+```
+
 ###
 
 <br clear="both">
+
+### 🛠️ Tecnologías y herramientas
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
@@ -44,6 +64,8 @@
 
 <br clear="both">
 
+### 🌐 Conectemos & 🎧 Lo que escucho
+
 <div data-importer="socials" align="left">
   <a href="https://www.linkedin.com/in/deveriick/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
@@ -52,6 +74,10 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
   </a>
 </div>
+
+<br>
+
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31khuenge7mc4p5gso63qbedfgpi&theme=dracula&count=1)
 
 ###
 
@@ -68,6 +94,3 @@
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
 </div>
-
-###
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31khuenge7mc4p5gso63qbedfgpi&theme=dracula&count=1)
